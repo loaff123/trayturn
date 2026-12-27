@@ -1,0 +1,5 @@
+Local prefix /trayturn/ 156.0.8078.79
+PASS 1366 900 languages, layout, keyboard, trace, locks, print layout, guard, CSV, JSON, error recovery, stress
+PASS 390 844 languages, layout, keyboard, trace, locks, print layout, guard, CSV, JSON, error recovery, stress
+PASS 320 720 languages, layout, keyboard, trace, locks, print layout, guard, CSV, JSON, error recovery, stress
+PASS 768 1024 languages, layout, keyboard, trace, locks, print layout, guard, CSV, JSON, error recovery, stress

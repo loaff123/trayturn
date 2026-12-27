@@ -1,0 +1,1 @@
+{"cases": 240, "exact_matches": 240, "orders": 2239440, "rejected_corruptions": ["tray count", "identity", "membership", "locked order", "before", "after", "suboptimal", "lower", "proof"], "seed": 20261227, "with_conflicting_minima": 116, "with_locks": 190, "with_repeated_memberships": 189, "with_ties": 203}
