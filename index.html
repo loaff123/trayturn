@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; base-uri 'none'; img-src 'self' data:; form-action 'none'">
+<title>TrayTurn · Sensory panels</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="data:,">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><nav class="wrap">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+<rect width="40" height="40" rx="13" fill="#124c40"/>
+<g fill="#fff1cf"><path d="M7 12h11l-2 11H9z"/><path d="M21 12h11l-2 11h-7z"/><path d="M7 26h25v3H7z"/></g>
+<ellipse cx="12.5" cy="12" rx="5.5" ry="2" fill="#ff9e67"/><ellipse cx="26.5" cy="12" rx="5.5" ry="2" fill="#b8d885"/></svg>
+<b>TrayTurn</b><span id="tag"></span><button id="lang"></button>
+</nav></header>
+<main class="wrap">
+<div class="top"><div><h1 id="heading"></h1><div id="stats"></div></div>
+<div class="tools"><select id="sample"></select><button id="edit"></button><button id="save" class="dark"></button></div></div>
+<div id="busy" role="status"></div>
+<div id="work" hidden>
+<div id="notice" hidden></div>
+<div class="layout">
+<section class="sheet">
+<div class="row"><h2 id="order"></h2><div class="switch"><button id="initial"></button><button id="suggested"></button></div></div>
+<p id="guide"></p>
+<div class="scroll"><table id="orders"></table></div>
+<div class="tools"><button id="print"></button><button id="base"></button></div>
+</section>
+<aside>
+<section class="score">
+<div class="row"><h2 id="balance"></h2><span id="badge"></span></div>
+<div id="metrics"></div>
+<details><summary id="meaning"></summary><p id="why"></p></details>
+</section>
+<section class="matrix">
+<div class="row"><h2 id="freq"></h2><div class="switch"><button id="next"></button><button id="slot"></button></div></div>
+<p id="legend"></p>
+<div class="scroll" tabindex="0"><table id="grid"></table></div>
+<div id="focus" role="status"></div>
+</section>
+<section class="estim"><h2 id="title"></h2><div id="count"></div>
+<details><summary id="basis"></summary><p id="read"></p><p id="missing"></p></details>
+</section>
+</aside>
+</div>
+<div class="row bottom"><span id="privacy"></span><div class="tools"><button id="source"></button><button id="report"></button><a href="./LICENSE" download>MIT</a></div></div>
+</div>
+</main>
+<dialog aria-labelledby="modal"><div class="row"><h2 id="modal"></h2><button id="cancel"></button></div>
+<p id="hint"></p>
+<label for="data" id="label"></label>
+<textarea id="data" spellcheck="false"></textarea>
+<p id="error" role="alert"></p>
+<button id="run" class="dark"></button>
+</dialog>
+<div id="cards"></div>
+</body>
+</html>
