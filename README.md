@@ -1,6 +1,6 @@
 # TrayTurn
 
-[简体中文](#简体中文)
+[Open TrayTurn](https://loaff123.github.io/trayturn/) · [简体中文](#简体中文)
 
 Two of ten tasting trays have gone out. Both started with sample 314 followed by 526. Can you still give each sample two turns in every position without moving samples between trays?
 
